@@ -1,3 +1,15 @@
 <resources>
     <string name="app_name">Action</string>
+    <string name="login_title">Sign in to Action</string>
+    <string name="login_email">Email address</string>
+    <string name="login_password">Password</string>
+    <string name="login_show_password">Show</string>
+    <string name="login_hide_password">Hide</string>
+    <string name="login_show_password_description">Show password</string>
+    <string name="login_hide_password_description">Hide password</string>
+    <string name="login_submit">Sign in</string>
+    <string name="login_email_required">Enter your email address.</string>
+    <string name="login_email_invalid">Enter a valid email address.</string>
+    <string name="login_password_required">Enter your password.</string>
+    <string name="login_unavailable">Sign-in is unavailable in this build.</string>
 </resources>
